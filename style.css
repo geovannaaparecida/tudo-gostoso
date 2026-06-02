@@ -1,0 +1,105 @@
+/* PÁGINA DA RECEITA (Estilo combinado) */
+
+.recipe-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 60px; /* Mantém o alinhamento padrão do seu site */
+}
+
+.recipe-header {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+}
+
+.recipe-header h1 {
+  font-size: 45px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.recipe-meta {
+  color: #777;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Destaque para a Dica de Ouro (Estilo Banner) */
+.recipe-tip {
+  background: #ffb347;
+  color: #c94f00;
+  padding: 25px;
+  border-radius: 15px;
+  font-size: 18px;
+  margin-bottom: 30px;
+  border-left: 8px solid #ff6b00;
+}
+
+.recipe-section {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+}
+
+.recipe-section h2 {
+  font-size: 32px;
+  color: #ff6b00; /* Laranja padrão do seu logo */
+  margin-bottom: 25px;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 10px;
+}
+
+.recipe-section h3 {
+  font-size: 20px;
+  color: #333;
+  margin: 20px 0 10px 0;
+}
+
+/* Estilização das Listas de Ingredientes */
+.recipe-section ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.recipe-section ul li {
+  font-size: 18px;
+  color: #555;
+  padding: 8px 0;
+  border-bottom: 1px dashed #eee;
+}
+
+/* Adiciona um detalhe laranja antes de cada ingrediente */
+.recipe-section ul li::before {
+  content: "✦ ";
+  color: #ff6b00;
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+/* Estilização do Passo a Passo */
+.recipe-section ol {
+  padding-left: 20px;
+}
+
+.recipe-section ol li {
+  font-size: 18px;
+  color: #555;
+  padding: 10px 0;
+  line-height: 1.6;
+}
+
+/* Efeito de destaque nos números do passo a passo */
+.recipe-section ol li::marker {
+  color: #ff6b00;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+img {
+  width: 100%;
+  border-radius: 15px;
+  margin-top: 20px;

@@ -1,0 +1,185 @@
+/* ==========================================================================
+   CONFIGURAÇÕES GERAIS E RESET
+   ========================================================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f7f7f7;
+  color: #333;
+}
+
+/* Regra para centralizar e alinhar todos os blocos no padrão de 900px do site */
+.MACARRAO,
+.ingredientes,
+.preparo {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 60px;
+}
+
+/* ==========================================================================
+   HEADER (Sua class original: .topo e .voltar)
+   ========================================================================== */
+.topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2f2f2f; /* Cinza escuro para manter a identidade */
+  padding: 20px 5%;
+  color: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+  margin-bottom: 40px;
+}
+
+.topo h1 {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.voltar {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  text-transform: uppercase;
+  background-color: #ff6b00; /* Laranja padrão do logo */
+  padding: 8px 18px;
+  border-radius: 4px;
+  transition: background 0.3s ease;
+}
+
+.voltar:hover {
+  background-color: #e05d00;
+}
+
+/* ==========================================================================
+   CONTAINER DA IMAGEM (Sua class original: .MACARRAO)
+   ========================================================================== */
+.MACARRAO {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.MACARRAO img {
+  width: 100% !important; /* Torna a imagem responsiva ignorando o width fixo */
+  max-width: 600px;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* ==========================================================================
+   SEÇÃO DE INGREDIENTES (Sua class original: .ingredientes)
+   ========================================================================== */
+.ingredientes {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+}
+
+.ingredientes h2 {
+  font-size: 32px;
+  color: #ff6b00; /* Laranja padrão */
+  margin-bottom: 25px;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 10px;
+}
+
+/* Estilização das Listas de Ingredientes */
+.ingredientes ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.ingredientes ul li {
+  font-size: 18px;
+  color: #555;
+  padding: 8px 0;
+  border-bottom: 1px dashed #eee;
+}
+
+/* Adiciona um detalhe laranja antes de cada ingrediente */
+.ingredientes ul li::before {
+  content: "✦ ";
+  color: #ff6b00;
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+/* ==========================================================================
+   SEÇÃO DE PREPARO (Sua class original: .preparo)
+   ========================================================================== */
+.preparo {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+}
+
+.preparo h2 {
+  font-size: 32px;
+  color: #ff6b00; /* Laranja padrão */
+  margin-bottom: 25px;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 10px;
+}
+
+/* Estilização do Passo a Passo */
+.preparo ol {
+  padding-left: 20px;
+}
+
+.preparo ol li {
+  font-size: 18px;
+  color: #555;
+  padding: 10px 0;
+  line-height: 1.6;
+}
+
+/* Efeito de destaque nos números do passo a passo */
+.preparo ol li::marker {
+  color: #ff6b00;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+/* ==========================================================================
+   RESPONSIVIDADE (Ajustes para Celular)
+   ========================================================================== */
+@media (max-width: 768px) {
+  .topo {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .MACARRAO,
+  .ingredientes,
+  .preparo {
+    padding: 0 20px;
+    margin: 20px auto;
+  }
+
+  .MACARRAO,
+  .ingredientes,
+  .preparo {
+    padding: 25px 20px;
+  }
+
+  .ingredientes h2, 
+  .preparo h2 {
+    font-size: 26px;
+  }
+}
